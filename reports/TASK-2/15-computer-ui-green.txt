@@ -1,0 +1,1 @@
+Actual browser check: after one human X, observed Computer’s turn with all squares aria-disabled, then exactly one O and X’s turn. Passed.

@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/mattpocock/skills",
+  "revision": "9169c92c5e536f285f006f878095963b4afc675e",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "vendor/mattpocock/skills/engineering/code-review/SKILL.md",
+      "source_path": "skills/engineering/code-review/SKILL.md",
+      "git_blob_sha": "6a5906e2d1592602aee7f72e4d36f9f52e5ad6d0"
+    },
+    {
+      "path": "vendor/mattpocock/skills/engineering/code-review/agents/openai.yaml",
+      "source_path": "skills/engineering/code-review/agents/openai.yaml",
+      "git_blob_sha": "9076774ba327f49068db9273feceda03bfe940fa"
+    },
+    {
+      "path": "vendor/mattpocock/skills/engineering/tdd/SKILL.md",
+      "source_path": "skills/engineering/tdd/SKILL.md",
+      "git_blob_sha": "01eadaa34e7c9a63a67d6dc3cce1cc81b0e49985"
+    },
+    {
+      "path": "vendor/mattpocock/skills/engineering/tdd/agents/openai.yaml",
+      "source_path": "skills/engineering/tdd/agents/openai.yaml",
+      "git_blob_sha": "651b838a7663e027b1b8884491e867f26bb9a021"
+    },
+    {
+      "path": "vendor/mattpocock/skills/engineering/tdd/mocking.md",
+      "source_path": "skills/engineering/tdd/mocking.md",
+      "git_blob_sha": "71cbfee674d93244ce81d1830b930ca9a69200bd"
+    },
+    {
+      "path": "vendor/mattpocock/skills/engineering/tdd/tests.md",
+      "source_path": "skills/engineering/tdd/tests.md",
+      "git_blob_sha": "7ab86479f925a1f9e8ba680af33cb3b12e015381"
+    },
+    {
+      "path": "vendor/mattpocock/LICENSE",
+      "source_path": "LICENSE",
+      "git_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
+    }
+  ]
+}
+

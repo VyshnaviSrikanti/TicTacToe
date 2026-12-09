@@ -1,0 +1,17 @@
+
+> test
+> node --test tests/*.test.js
+
+✔ a new round has nine empty squares and X to move (0.615125ms)
+✔ a valid move places X without changing the prior board (0.083958ms)
+✔ valid moves alternate players (0.047708ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 36.757917
+
+Exit code: 0

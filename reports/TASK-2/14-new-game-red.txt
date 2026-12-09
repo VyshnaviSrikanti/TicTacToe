@@ -1,0 +1,1 @@
+Browser before New game handler: clicking New game left round visible and One player mode button hidden; expected mode selection, observed false.

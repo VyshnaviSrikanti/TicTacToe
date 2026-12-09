@@ -1,0 +1,21 @@
+
+> test
+> node --test tests/*.test.js
+
+✔ a new round has nine empty squares and X to move (0.710792ms)
+✔ a valid move places X without changing the prior board (0.121709ms)
+✔ valid moves alternate players (0.471292ms)
+✔ occupied and out-of-board moves leave board and turn unchanged (0.092292ms)
+✔ each of the eight winning lines is recognized for either player (0.122792ms)
+✔ a full board without a winning line is a draw (0.055458ms)
+✔ moves stop after a win or a draw (0.057875ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37.291625
+
+Exit code: 0

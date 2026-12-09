@@ -1,0 +1,20 @@
+{
+  "README.md": "7bbdbcc7f649e784e00c99941ff666bb76c6f502e9f8f8a66ab59fb20d4dfd59",
+  "docs/skill-sources.md": "4ffa8c0c8b00d630b455744935cf097a672d62968c5ebed2752c8b1f4081d2ed",
+  ".agents/skills/reviewer/SKILL.md": "b83a65ab81968445762b8ef5866316cbf3fcf68b2261f8d442fc4edb9441ce02",
+  ".agents/skills/code-review/LICENSE": "75a3995e59b44c3593a61bb115e61ec95bdc2f870b0a9dc6b4fd88275f701d84",
+  ".agents/skills/code-review/SKILL.md": "dca387e1a864656cd8d01aa3b3d5ef8960acdc2fda5e7037000636f553f92e88",
+  ".agents/skills/builder/SKILL.md": "3547fcc34c4c2f85edbadb215c647042e7922e5370dc330bb2901cf6358a7f9f",
+  ".agents/skills/tdd/LICENSE": "75a3995e59b44c3593a61bb115e61ec95bdc2f870b0a9dc6b4fd88275f701d84",
+  ".agents/skills/tdd/mocking.md": "dfdb44dae3ddce8c010d6eed6333314f42dbebb68c45fc079778ab51cd014a70",
+  ".agents/skills/tdd/tests.md": "bebba903732e5abef613dfcadff2bc42b07d2bf43e9ed4a210743b07029ebb3d",
+  ".agents/skills/tdd/SKILL.md": "c9018c083754fbf65025de51fcedae55882dff2ba967636900f6d176a3cade84",
+  "vendor/mattpocock/provenance.json": "8c1f23e6c1b7bb9ae365b0b824908805962b3730474f12f1625fcb2412cc3576",
+  "vendor/mattpocock/LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+  "vendor/mattpocock/skills/engineering/code-review/SKILL.md": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
+  "vendor/mattpocock/skills/engineering/code-review/agents/openai.yaml": "8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352",
+  "vendor/mattpocock/skills/engineering/tdd/mocking.md": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
+  "vendor/mattpocock/skills/engineering/tdd/tests.md": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a",
+  "vendor/mattpocock/skills/engineering/tdd/SKILL.md": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+  "vendor/mattpocock/skills/engineering/tdd/agents/openai.yaml": "ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
+}

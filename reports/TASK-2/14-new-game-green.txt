@@ -1,0 +1,1 @@
+Browser after New game handler: clicking New game returns to visible One player and Two players controls; pass.

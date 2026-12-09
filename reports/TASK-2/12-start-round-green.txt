@@ -1,0 +1,1 @@
+Browser check after start handler: nine empty square buttons and X’s turn observed; pass.

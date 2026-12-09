@@ -1,0 +1,1 @@
+Browser before computer integration: after human X, no O mark appeared and round stayed on O’s turn. Expected one computer mark; observed zero (false).

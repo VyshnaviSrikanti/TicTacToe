@@ -1,0 +1,1 @@
+Browser after square-handler implementation: Row 1 column 1 contains X and status is O’s turn; pass.

@@ -1,0 +1,44 @@
+
+> test
+> node --test tests/*.test.js
+
+✔ a new round has nine empty squares and X to move (0.551583ms)
+✔ a valid move places X without changing the prior board (0.101125ms)
+✔ valid moves alternate players (0.281709ms)
+✔ occupied and out-of-board moves leave board and turn unchanged (0.039375ms)
+✔ each of the eight winning lines is recognized for either player (0.110875ms)
+✔ a full board without a winning line is a draw (0.050042ms)
+✔ moves stop after a win or a draw (0.120792ms)
+✔ a winning ninth move is a win rather than a draw (0.080541ms)
+✖ Easy chooses only empty squares across the random selection range (0.871291ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 36.644708
+
+✖ failing tests:
+
+test at tests/opponent.test.js:6:1
+✖ Easy chooses only empty squares across the random selection range (0.871291ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  null !== 0
+  
+      at TestContext.<anonymous> (file:///Users/vyshnavisrikanti/Documents/Codex/2026-12-09/i-x20/TicTacToe/tests/opponent.test.js:10:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.start (node:internal/test_runner/test:1242:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+Exit code: 1

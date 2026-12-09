@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f1fb">
+  <meta name="description" content="A little friendly competition. Play tic-tac-toe with a friend or an easy computer opponent.">
+  <title>Your move · Tic Tac Toe</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232d2855'/%3E%3Cpath d='M20 20L44 44M44 20L20 44' stroke='%23b5f3d9' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/ui.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Your move home"><span class="brand-icon" aria-hidden="true">✳</span> your move<span class="brand-dot">.</span></a>
+    <span class="local-label">Good old-fashioned fun</span>
+  </header>
+  <main>
+    <div class="intro"><span class="eyebrow">A CLASSIC FOR A REASON</span><h1>Small board.<br>Big rivalry<span>.</span></h1><p>Three in a row. One more round. You know the drill.</p></div>
+    <section class="game-card" aria-label="Tic tac toe game">
+      <section id="selection" aria-labelledby="choose-title">
+        <div class="card-heading"><span class="mini-label">LET’S PLAY</span><h2 id="choose-title">Who’s your opponent?</h2><p>Pick your company. X always goes first.</p></div>
+        <div class="mode-options">
+          <button type="button" class="mode-button" id="single" aria-label="One player"><span class="mode-art" aria-hidden="true">X <span>◉</span></span><strong>One player</strong><span>You vs. computer</span><span class="difficulty">Easy & easygoing</span></button>
+          <button type="button" class="mode-button" id="two" aria-label="Two players"><span class="mode-art duo" aria-hidden="true">X <span>O</span></span><strong>Two players</strong><span>You vs. a friend</span><span class="difficulty">Same screen, shared fun</span></button>
+        </div>
+        <div class="selection-note"><span aria-hidden="true">✦</span> No sign-up. Just a little friendly competition.</div>
+      </section>
+      <section id="round" aria-label="Current round" hidden>
+        <div class="round-toolbar"><span id="mode-label" class="mode-badge"></span><button type="button" id="new-game" class="text-button">New game</button></div>
+        <div class="turn-area"><span id="turn-mark" class="turn-mark" aria-hidden="true">X</span><div><h2 id="status" role="status" aria-live="polite" aria-atomic="true">X’s turn</h2><p id="hint">Pick an empty square.</p></div></div>
+        <div id="board" class="board" role="group" aria-label="Game board"></div>
+        <div class="player-key"><span><b class="x-key">X</b><span id="x-name">Player X</span></span><span><b class="o-key">O</b><span id="o-name">Player O</span></span></div>
+      </section>
+    </section>
+    <p class="below-card"><span aria-hidden="true">✳</span> Make your move. Make someone smile.</p>
+  </main>
+  <footer><span>TIC TAC TOE, WITH A LITTLE PERSONALITY.</span><span>Made for a moment of play.</span></footer>
+</body>
+</html>

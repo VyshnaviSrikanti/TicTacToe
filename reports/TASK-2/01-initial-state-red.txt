@@ -1,0 +1,62 @@
+
+> test
+> node --test tests/*.test.js
+
+✖ a new round has nine empty squares and X to move (0.809917ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34.36675
+
+✖ failing tests:
+
+test at tests/game.test.js:5:1
+✖ a new round has nine empty squares and X to move (0.809917ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + undefined
+  - {
+  -   board: [
+  -     null,
+  -     null,
+  -     null,
+  -     null,
+  -     null,
+  -     null,
+  -     null,
+  -     null,
+  -     null
+  -   ],
+  -   currentPlayer: 'X',
+  -   result: null,
+  -   winningCells: []
+  - }
+  
+      at TestContext.<anonymous> (file:///Users/vyshnavisrikanti/Documents/Codex/2026-12-09/i-x20/TicTacToe/tests/game.test.js:6:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.start (node:internal/test_runner/test:1242:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: {
+      board: [
+        null, null, null,
+        null, null, null,
+        null, null, null
+      ],
+      currentPlayer: 'X',
+      result: null,
+      winningCells: []
+    },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+Exit code: 1

@@ -1,0 +1,23 @@
+project_name: "TicTacToe"
+default_status: "To Do"
+statuses: ["To Do", "In Progress", "Review", "Awaiting Approval", "Done"]
+labels: []
+date_format: yyyy-mm-dd
+max_column_width: 20
+auto_open_browser: false
+default_port: 6420
+remote_operations: false
+auto_commit: false
+filesystem_only: false
+bypass_git_hooks: false
+check_active_branches: false
+active_branch_days: 30
+task_prefix: "task"
+definition_of_done:
+  - Every acceptance criterion has recorded verification evidence
+  - Behavior changes have failing-then-passing test evidence and relevant tests pass; documentation-only work has appropriate review
+  - Changes follow the agreed scope and architecture
+  - Applicable ADRs reflect final implementation and have developer approval
+  - Reviewer checks are complete with no unresolved blocking findings; self-review is labelled
+  - Task report records changes, actual checks and results, review findings, and limitations
+  - Developer explicitly approved task closure; push and publication approvals remain separate

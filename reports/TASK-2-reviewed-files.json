@@ -1,0 +1,13 @@
+{
+  "index.html": "3af8d242734653ab0adaf93fca2d383a4a240089536d351678b5200cf35ff600",
+  "styles.css": "fb8efd4f0bda8db9201daa90275d264b42b98064c9fcddbab865f59fff43de4f",
+  "package.json": "d6e5789b090d3f063efed9ed1a51c7a05e6d666a161ba0e3fb13a19cbffc9e7f",
+  "README.md": "e85e1b5c5134d4fb991c2c0ef59af319a47bb5224667eb998207487e37267dc5",
+  "docs/requirements.md": "af06dcee6ad610a81a642a4c965f805c973ba1ed54da9cffba3ea13c1b49bbe0",
+  "docs/adrs/001-browser-game-boundary.md": "4db9f2c0003db9720dc1bea8c86f1d1965c5bc4701cdaa1569dd632fcd4d2ee6",
+  "src/game.js": "f30e4680693e2ab44ff8defc59769b56d6a47b442ae0628406aa89edc299dc49",
+  "src/ui.js": "b31d8229e2c2963d42a0f64fa762e90e5ef3bc7c2a6abda7f3fcda9b94efd849",
+  "src/opponent.js": "a6ff8f260020fb3f88e1c69ced45947a87b344e42463a96cc1dea601b0334e45",
+  "tests/opponent.test.js": "b731a8bbbaf58204d529809ca1fa58dd5e04b16c5b1d8d83a2a76334cd14c26e",
+  "tests/game.test.js": "94bb905bafbed605b9e6d9efaf829d9fcd93c566bf7ab6ad493f42c4c786e0c5"
+}

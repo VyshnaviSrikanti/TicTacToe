@@ -1,0 +1,1 @@
+Browser check before square click handler: clicked Row 1 column 1; expected X at that square; observed no X button (false).

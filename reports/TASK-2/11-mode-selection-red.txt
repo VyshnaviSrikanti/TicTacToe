@@ -1,0 +1,3 @@
+Browser check before index.html existed: expected One player button count 1; observed 0.
+Observed page: Directory listing for /. Mode selection was absent.
+Recorded via cua_repl browser DOM inspection before implementing the selection screen.

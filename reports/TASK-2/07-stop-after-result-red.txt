@@ -1,0 +1,77 @@
+
+> test
+> node --test tests/*.test.js
+
+✔ a new round has nine empty squares and X to move (0.507125ms)
+✔ a valid move places X without changing the prior board (0.093959ms)
+✔ valid moves alternate players (0.3795ms)
+✔ occupied and out-of-board moves leave board and turn unchanged (0.079708ms)
+✔ each of the eight winning lines is recognized for either player (0.125125ms)
+✔ a full board without a winning line is a draw (0.054834ms)
+✖ moves stop after a win or a draw (0.591709ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 35.117959
+
+✖ failing tests:
+
+test at tests/game.test.js:56:1
+✖ moves stop after a win or a draw (0.591709ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    {
+      board: [
+        'X',
+        'X',
+        'X',
+  ...
+        null,
+  +     'X'
+  -     null
+      ],
+      currentPlayer: 'X',
+      result: 'X',
+      winningCells: [
+        0,
+  
+      at TestContext.<anonymous> (file:///Users/vyshnavisrikanti/Documents/Codex/2026-12-09/i-x20/TicTacToe/tests/game.test.js:60:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: {
+      board: [
+        'X',  'X',  'X',
+        'O',  'O',  null,
+        null, null, 'X'
+      ],
+      currentPlayer: 'X',
+      result: 'X',
+      winningCells: [ 0, 1, 2 ]
+    },
+    expected: {
+      board: [
+        'X',  'X',  'X',
+        'O',  'O',  null,
+        null, null, null
+      ],
+      currentPlayer: 'X',
+      result: 'X',
+      winningCells: [ 0, 1, 2 ]
+    },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+Exit code: 1

@@ -1,0 +1,77 @@
+
+> test
+> node --test tests/*.test.js
+
+✔ a new round has nine empty squares and X to move (0.506292ms)
+✔ a valid move places X without changing the prior board (0.072708ms)
+✔ valid moves alternate players (0.04275ms)
+✖ occupied and out-of-board moves leave board and turn unchanged (0.881625ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 39.377666
+
+✖ failing tests:
+
+test at tests/game.test.js:27:1
+✖ occupied and out-of-board moves leave board and turn unchanged (0.881625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+      board: [
+        null,
+        null,
+        null,
+        null,
+  +     'O',
+  -     'X',
+        null,
+        null,
+        null,
+        null
+      ],
+  +   currentPlayer: 'X',
+  -   currentPlayer: 'O',
+      result: null,
+      winningCells: []
+    }
+  
+      at TestContext.<anonymous> (file:///Users/vyshnavisrikanti/Documents/Codex/2026-12-09/i-x20/TicTacToe/tests/game.test.js:30:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: {
+      board: [
+        null, null, null,
+        null, 'O',  null,
+        null, null, null
+      ],
+      currentPlayer: 'X',
+      result: null,
+      winningCells: []
+    },
+    expected: {
+      board: [
+        null, null, null,
+        null, 'X',  null,
+        null, null, null
+      ],
+      currentPlayer: 'O',
+      result: null,
+      winningCells: []
+    },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+Exit code: 1

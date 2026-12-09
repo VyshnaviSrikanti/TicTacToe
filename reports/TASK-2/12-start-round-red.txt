@@ -1,0 +1,1 @@
+Clicked Two players before round handler implementation. Expected visible Game board; observed false.
